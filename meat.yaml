@@ -1,0 +1,5 @@
+train: images/train  # 訓練集照片
+val: images/val      # 驗證集照片
+
+nc: 5
+names: ['Rare', 'Medium_Rare', 'Medium', 'Medium_Well', 'Well_Done']
